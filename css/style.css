@@ -4167,6 +4167,7 @@ footer #Redes_sociales a img {
         display: flex;
         flex-direction: column;
         align-items: center;
+        display: none;
 
     }
 
@@ -4276,7 +4277,7 @@ footer #Redes_sociales a img {
         display: flex;
         flex-direction: column;
         align-items: center;
-        /* display: none; */
+        display: none;
     }
 
 
@@ -4398,7 +4399,7 @@ footer #Redes_sociales a img {
         display: flex;
         flex-direction: column;
         align-items: center;
-        /* display: none; */
+        display: none;
     }
 
 
@@ -4629,7 +4630,7 @@ footer #Redes_sociales a img {
         gap: 36px;
         justify-content: space-between;
         align-items: center;
-        /* display: none; */
+        display: none;
 
     }
 
@@ -4677,6 +4678,7 @@ footer #Redes_sociales a img {
         color: white;
         gap: 10px;
         width: 100%;
+        padding-bottom: 100px;
         
 
     }
@@ -4704,8 +4706,8 @@ footer #Redes_sociales a img {
         flex-direction: column;
 
         position: absolute;
-        right: 20px;
-        bottom: 150px;
+        right: 190px;
+        bottom: -40px;
         gap: 10px;
     }
 
@@ -4769,7 +4771,7 @@ footer #Redes_sociales a img {
         gap: 20px;
         justify-content: space-between;
         align-items: center;
-        /* display: none; */
+        display: none;
 
     }
 
@@ -4779,10 +4781,12 @@ footer #Redes_sociales a img {
         flex-direction: column;
         gap: 41px;
         align-items: center;
+        padding-bottom: 100px;
 
 
 
     }
+   
 
     /* selector titulo h3 primer paquete */
     body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete h2 span {
@@ -4802,7 +4806,7 @@ footer #Redes_sociales a img {
     /* selector de titulos h2 id primer paquete */
 
 
-    body main #section_uniforme #seccion_uniforme_ #Segundo_paquete h2 {
+    body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete h2 {
 
         color: #C96813;
         font-size: 30px;
@@ -4816,7 +4820,7 @@ footer #Redes_sociales a img {
         display: flex;
         flex-direction: column;
         color: white;
-        gap: 40px;
+        gap: 20px;
         width: 100%;
         position: relative;
 
@@ -4845,8 +4849,8 @@ footer #Redes_sociales a img {
         flex-direction: column;
 
         position: absolute;
-        right: -50px;
-        bottom: 0px;
+        right: 180px;
+        bottom: -130px;
         gap: 10px;
     }
 
@@ -4860,7 +4864,7 @@ footer #Redes_sociales a img {
         border-color: #163B17;
         border-radius: 20px;
         width: fit-content;
-        font-size: 25px;
+        font-size: 20px;
         text-decoration: none;
         text-align: center;
         justify-content: center;
@@ -4881,7 +4885,7 @@ footer #Redes_sociales a img {
         border-color: #163B17;
         border-radius: 20px;
         width: fit-content;
-        font-size: 25px;
+        font-size: 20px;
         text-decoration: none;
         text-align: center;
         justify-content: center;
@@ -4909,10 +4913,10 @@ footer #Redes_sociales a img {
         display: flex;
         flex-direction: column;
         padding: 100px;
-        gap: 36px;
+        gap: 20px;
         justify-content: space-between;
         align-items: center;
-        /* display: none; */
+        display: none;
 
     }
 
@@ -4961,6 +4965,7 @@ footer #Redes_sociales a img {
         gap: 40px;
         width: 100%;
         position: relative;
+        padding-bottom: 100px;
 
     }
 
@@ -4987,8 +4992,8 @@ footer #Redes_sociales a img {
         flex-direction: column;
 
         position: absolute;
-        right: 50px;
-        bottom: 0px;
+        right: 180px;
+        bottom: -50px;
         gap: 10px;
     }
 
@@ -5399,6 +5404,7 @@ footer #Redes_sociales a img {
 
     body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS {
         background-image: url(../img/fondos/fondo\ tablet.jpg);
+        display: none;
 
     }
 
@@ -5566,6 +5572,7 @@ footer #Redes_sociales a img {
 
         align-items: center;
         justify-content: center;
+        display: none;
     }
 
 
@@ -5727,6 +5734,7 @@ footer #Redes_sociales a img {
 
     body main #MAIN_GALERIA #GALERIA_BERSERKER {
         background-image: url(../img/fondos/fondo\ tablet.jpg);
+        display: none;
     }
 
 
@@ -5864,6 +5872,7 @@ footer #Redes_sociales a img {
         align-items: center;
         justify-content: space-between;
         text-align: center;
+        display: none;
 
 
 
@@ -5911,6 +5920,73 @@ footer #Redes_sociales a img {
 
 
 
+
+    /* SELECTORES DE SECCION politicas */
+
+    body main #politicas {
+
+        padding-top: 150px;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+
+        background-image: url(../img/fondos/fondo\ tablet.jpg);
+
+
+        align-items: center;
+        justify-content: space-between;
+        text-align: center;
+        display: none;
+
+
+    }
+
+    body main #politicas h2 {
+        color: #E05B13;
+        font-size: 30px;
+    }
+
+    body main #politicas .politicas_content {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+        align-items: left;
+        text-align: left;
+    }
+
+    body main #politicas .politicas_content p {
+        color: rgb(255, 255, 255);
+        width: 100%;
+        font-size: 14px;
+    }
+
+    body main #politicas .politicas_content p span {
+        font-size: 12px;
+        color: #e0922a;
+    }
+
+
+    body main #politicas .btn {
+        display: flex;
+        width: auto;
+        padding: 5px 15px;
+        border: solid 2px #C96813;
+        border-radius: 25px;
+        background-color: rgba(255, 68, 0, 0.082);
+        font-size: 20px;
+        color: white;
+        text-decoration: none;
+        transition: all 1.1s ease-in-out;
+        align-items: center;
+        text-align: center;
+
+    }
+
+
+
+
+
     /* selectores de configuracion footer version tablet */
 
     footer {
@@ -5924,6 +6000,7 @@ footer #Redes_sociales a img {
         padding: 100px 50px;
         gap: 50px;
         align-items: top;
+        
 
     }
 
@@ -6028,68 +6105,28 @@ footer #Redes_sociales a img {
 
 
 
-    /* SELECTORES DE SECCION politicas */
-
-    body main #politicas {
-
-        padding-top: 150px;
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-
-        background-image: url(../img/fondos/fondo\ tablet.jpg);
-
-
-        align-items: center;
-        justify-content: space-between;
-        text-align: center;
-
-
-    }
-
-    body main #politicas h2 {
-        color: #E05B13;
-        font-size: 30px;
-    }
-
-    body main #politicas .politicas_content {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-        padding: 20px;
-        align-items: left;
-        text-align: left;
-    }
-
-    body main #politicas .politicas_content p {
-        color: rgb(255, 255, 255);
-        width: 100%;
-        font-size: 14px;
-    }
-
-    body main #politicas .politicas_content p span {
-        font-size: 12px;
-        color: #e0922a;
-    }
-
-
-    body main #politicas .btn {
-        display: flex;
-        width: auto;
-        padding: 5px 15px;
-        border: solid 2px #C96813;
-        border-radius: 25px;
-        background-color: rgba(255, 68, 0, 0.082);
-        font-size: 20px;
-        color: white;
-        text-decoration: none;
-        transition: all 1.1s ease-in-out;
-        align-items: center;
-        text-align: center;
-
-    }
-
+    
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6798,7 +6835,7 @@ footer #Redes_sociales a img {
         display: flex;
         flex-direction: column;
         align-items: center;
-        /* display: none; */
+        display: none;
     }
 
 
@@ -6920,7 +6957,7 @@ footer #Redes_sociales a img {
         display: flex;
         flex-direction: column;
         align-items: center;
-        /* display: none; */
+        display: none;
     }
 
 
@@ -7159,7 +7196,7 @@ footer #Redes_sociales a img {
         gap: 10px;
         justify-content: space-between;
         align-items: center;
-        /* display: none; */
+        display: none;
 
     }
 
@@ -7303,7 +7340,7 @@ footer #Redes_sociales a img {
         gap: 20px;
         justify-content: space-between;
         align-items: center;
-        /* display: none; */
+        display: none;
 
     }
 
@@ -7444,7 +7481,7 @@ footer #Redes_sociales a img {
         gap: 10px;
         justify-content: space-between;
         align-items: center;
-        /* display: none; */
+        display: none;
 
     }
 
@@ -8036,6 +8073,7 @@ footer #Redes_sociales a img {
         padding: 50px 20px;
         align-items: center;
         text-align: center;
+        
 
     }
 
@@ -8218,6 +8256,7 @@ footer #Redes_sociales a img {
 
         align-items: center;
         justify-content: center;
+        display: none;
     }
 
 
@@ -8542,6 +8581,7 @@ footer #Redes_sociales a img {
         justify-content: space-between;
         text-align: center;
         padding: 50px 20px;
+        display: none;
 
 
 
@@ -8607,6 +8647,7 @@ footer #Redes_sociales a img {
         text-align: center;
         padding: 50px 30px;
         gap: 5px;
+        display: none;
 
 
     }
