@@ -791,7 +791,7 @@ body main #Informacion_Evento #section_cards_informacion_del_evento {
     display: flex;
     justify-content: space-between;
     gap: 50px;
-    background-color: #0C530E;
+    
 
 }
 
@@ -6103,7 +6103,7 @@ footer #Redes_sociales a img {
 
     header {
         background-image: url(../img/hero/Imagen_Hero_Section_mobil_JPG.jpg);
-        width: 100%;
+        
 
     }
 
@@ -6615,14 +6615,14 @@ footer #Redes_sociales a img {
     body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 {
         background-image: url(../img/fondos/fondo\ tablet.jpg);
         padding: 50px;
-        width: 100%;
+        max-width: 390px;
         gap: 10px;
         align-items: center;
 
     }
 
     body main #section_RUTAS_ETAPAS #section_RUTAS_ETAPAS_HOVER_1 h2 {
-        font-size: 30px;
+        font-size: 20px;
         text-align: center;
     }
 
@@ -7408,7 +7408,7 @@ footer #Redes_sociales a img {
     /* boton comprar */
     body main #section_uniforme #seccion_uniforme_2 #Segundo_paquete #textos_segundopaquete .botones #btn2 {
 
-        display: flex;
+       
         color: #C96813;
         padding: 5px 20px;
         border: solid 3px;
@@ -7419,7 +7419,7 @@ footer #Redes_sociales a img {
         text-decoration: none;
         text-align: center;
         justify-content: center;
-        transition: all 1.1s ease-in-out;
+        
 
     }
 
@@ -7435,10 +7435,7 @@ footer #Redes_sociales a img {
     body main #section_uniforme #seccion_uniforme_3 {
         width: 100%;
         background-image: url(../img/fondos/fondo\ tablet.jpg);
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: 100% 100%;
+      
         max-width: 390px;
         display: flex;
         flex-direction: column;
@@ -7658,7 +7655,7 @@ footer #Redes_sociales a img {
     body main #SECTION_EXPERIENCIA_LOS_SANTOS #EXPERIENCIALOSSANTOS .CARDS_EXPERIENCIA_LOS_SANTOS a {
         font-size: 10px;
         display: flex;
-        padding: 5;
+        padding: 5px;
         width:fit-content;
         transition: all 1.1s ease;
         border: solid 1px #E05B13;
