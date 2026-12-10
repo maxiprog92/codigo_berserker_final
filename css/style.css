@@ -2673,6 +2673,7 @@ body main #ALL_FORMS #SECTION_FORMULARIO_COMPRAS {
     background-size: 100% 100%;
     padding: 100px 75px;
     align-items: center;
+    display: none;
 
 }
 
@@ -2915,6 +2916,7 @@ body main #ALL_FORMS #REGISTRO_EXITOSO {
     gap: 50px;
     text-align: center;
     justify-content: space-between;
+    display: none;
 }
 
 
